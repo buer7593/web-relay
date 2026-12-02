@@ -1,0 +1,13 @@
+# 本地接力记录和 Python 缓存
+.web-relay/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# 本机凭据与未审查的本地配置
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
